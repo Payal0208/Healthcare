@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Mulish', sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #1f1534;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  padding: 20px 0;
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.logo-circle {
+  background: #458ff6;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #1f1534;
+  font-weight: 400;
+}
+
+/* ================= HERO ================= */
+.hero {
+  padding: 80px 0;
+}
+
+.hero-flex {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  margin: 25px 0;
+  color: #7d7987;
+  line-height: 1.6;
+}
+
+.hero-img img {
+  width: 100%;
+}
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+  padding: 14px 36px;
+  background: #458ff6;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  padding: 14px 36px;
+  border: 2px solid #458ff6;
+  color: #458ff6;
+  background: transparent;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= SERVICES ================= */
+.services {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 36px;
+}
+
+.section-desc {
+  max-width: 600px;
+  margin: 20px auto 60px;
+  color: #7d7987;
+  line-height: 1.6;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 40px 25px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.card img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* ================= HEALTHCARE ================= */
+.healthcare {
+  padding: 100px 0;
+}
+
+.healthcare-flex {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.healthcare-img img {
+  width: 100%;
+}
+
+.healthcare-text h2 {
+  font-size: 36px;
+}
+
+.healthcare-text p {
+  margin: 25px 0;
+  color: #7d7987;
+  line-height: 1.6;
+}
+
+/* ================= DOWNLOAD ================= */
+.download {
+  padding: 100px 0;
+}
+
+.download-flex {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.download-img img {
+  width: 100%;
+}
+
+/* ================= TESTIMONIAL ================= */
+.testimonials {
+  padding: 100px 0;
+}
+
+.testimonial-box {
+  background: linear-gradient(135deg, #67c3f3, #5a98f2);
+  color: white;
+  padding: 60px;
+  border-radius: 25px;
+  text-align: center;
+}
+
+.user {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.user img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.quote {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #458ff6;
+  color: white;
+  padding: 80px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer a {
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: white;
+  opacity: 0.9;
+}
+
+/* ================= ARTICLES ================= */
+.articles {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.articles h2 {
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-bottom: 60px;
+}
+
+.article-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.article-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.article-content {
+  padding: 25px;
+}
+
+.article-content h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #1f1534;
+}
+
+.article-content p {
+  font-size: 14px;
+  color: #7d7987;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.article-content a {
+  color: #458ff6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+/* ===== FIX DOWNLOAD SECTION IMAGE SIZE (MAKE IT BIG) ===== */
+
+.download-flex {
+  display: flex;
+  align-items: center;
+  gap: 40px; 
+}
+
+.download-text {
+  flex: 1;
+}
+
+.download-img {
+  flex: 1.2; 
+  display: flex;
+  justify-content: center;
+}
+
+.download-img img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+
